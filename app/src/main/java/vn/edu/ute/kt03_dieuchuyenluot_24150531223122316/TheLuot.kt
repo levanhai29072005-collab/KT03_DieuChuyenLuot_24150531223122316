@@ -1,4 +1,5 @@
 package vn.edu.ute.kt03_dieuchuyenluot_24150531223122316
+
 data class TheLuot(
     val maThe_2316: String,
     val hoTen_2316: String,
@@ -6,14 +7,16 @@ data class TheLuot(
     val tenVietTat_2316: String,
     val nhomLuot_2316: String
 )
-fun String.ChuanHoaTen_2316(): String{
+fun String.chuanHoaTen_2316(): String {
     return this.trim()
 }
+
 fun String.vietTatTen_2316(): String {
     val words = this.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
     if (words.isEmpty()) return ""
     return words.joinToString("") { it.first().uppercase() }
 }
+
 object QuyTacThe_2316 {
     fun taoMaThe_2316(soThuTu: Int): String {
         return "T$soThuTu"
